@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# C++
+backend/build/
+backend/cmake-build-*/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+.vs/
+
+# Build artifacts
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Electron
+dist/
+out/
+
+# Generated resources
+backend/resources/*.png
+!backend/resources/generate_samples.py

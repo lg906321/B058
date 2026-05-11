@@ -1,0 +1,15 @@
+{
+  "name": "skin-preview-app",
+  "version": "1.0.0",
+  "description": "角色皮肤预览与试穿应用",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

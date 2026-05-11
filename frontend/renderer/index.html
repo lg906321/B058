@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>角色皮肤预览系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>🎮 角色皮肤预览系统</h1>
+            <div class="user-info">
+                <span id="currentUser">当前用户: User #1</span>
+            </div>
+        </header>
+        
+        <div class="main-content">
+            <aside class="skin-list-panel">
+                <div class="panel-header">
+                    <h2>皮肤列表</h2>
+                    <button id="refreshBtn" class="btn btn-small">刷新</button>
+                </div>
+                <div id="skinList" class="skin-list"></div>
+            </aside>
+            
+            <main class="preview-panel">
+                <div class="panel-header">
+                    <h2 id="selectedSkinTitle">选择一个皮肤进行预览</h2>
+                    <div class="status-indicator" id="statusIndicator"></div>
+                </div>
+                
+                <div class="canvas-container">
+                    <canvas id="previewCanvas" width="400" height="500"></canvas>
+                    <div id="loadingOverlay" class="loading-overlay">
+                        <div class="spinner"></div>
+                        <p>加载中...</p>
+                    </div>
+                </div>
+                
+                <div class="action-panel">
+                    <div id="skinInfo" class="skin-info"></div>
+                    <div class="action-buttons">
+                        <button id="tryOnBtn" class="btn btn-primary" disabled>试穿</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+        
+        <div id="toast" class="toast"></div>
+    </div>
+    
+    <script src="renderer.js"></script>
+</body>
+</html>
